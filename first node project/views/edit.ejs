@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div class="main w-full min-h-screen bg-zinc-900 p-10 text-white">
+      <a class="text-blue-500 inline-block mb-10" href="/"
+        >Go back to home page</a
+      >
+      <form action="/edit" method="post">
+        <input
+          type="text"
+          class="block px-5 py-2 bg-zinc-800 w-1/4 rounded-lg outline-none"
+          placeholder="Previous name "
+          name="Previous"
+          value="<%=filename %>"
+        />
+        <input
+          type="text"
+          class="block px-5 py-2 bg-zinc-800 w-1/4 mb-2 rounded-lg outline-none mt-2"
+          placeholder="New name "
+          name="new"
+        />
+        <input
+          type="submit"
+          value="Update Name"
+          class="mt-2 bg-yellow-600 px-5 py-2 rounded-md"
+        />
+      </form>
+    </div>
+  </body>
+</html>
